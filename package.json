@@ -1,0 +1,18 @@
+{
+  "name": "webrtc-multiplayer-backbone",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @p2p/signaling-server",
+    "dev:client": "npm run dev -w @p2p/game-client",
+    "build": "npm run build -w @p2p/shared-protocol && npm run build -w @p2p/signaling-server && npm run build -w @p2p/game-client",
+    "check": "npm run check -ws"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
